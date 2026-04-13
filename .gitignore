@@ -20,3 +20,4 @@ data/uploads/
 # OS/editor noise
 .DS_Store
 .vscode/
+.vercel
