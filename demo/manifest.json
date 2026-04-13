@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "clean-catering",
+    "merchant_name": "Acme Foods Private Limited",
+    "category": "Catering",
+    "business_description": "Enterprise catering and pantry management for offices.",
+    "document_path": "demo/docs/clean-catering.txt",
+    "website_path": "/clean-catering/",
+    "expected_routing": "APPROVE"
+  },
+  {
+    "slug": "clean-software",
+    "merchant_name": "Northstar Labs LLP",
+    "category": "Software",
+    "business_description": "B2B workflow software for finance teams.",
+    "document_path": "demo/docs/clean-software.txt",
+    "website_path": "/clean-software/",
+    "expected_routing": "APPROVE"
+  },
+  {
+    "slug": "crypto-education",
+    "merchant_name": "Blockwise Learn Private Limited",
+    "category": "Education",
+    "business_description": "Crypto learning platform and market insights.",
+    "document_path": "demo/docs/crypto-education.txt",
+    "website_path": "/crypto-education/",
+    "expected_routing": "NEEDS_REVIEW"
+  },
+  {
+    "slug": "dropshipping",
+    "merchant_name": "UrbanCart Retail",
+    "category": "Ecommerce",
+    "business_description": "General ecommerce storefront for trending products.",
+    "document_path": "demo/docs/dropshipping.txt",
+    "website_path": "/dropshipping/",
+    "expected_routing": "NEEDS_REVIEW"
+  },
+  {
+    "slug": "wellness-supplements",
+    "merchant_name": "VitalPeak Wellness",
+    "category": "Healthcare",
+    "business_description": "Wellness supplements and performance products.",
+    "document_path": "demo/docs/wellness-supplements.txt",
+    "website_path": "/wellness-supplements/",
+    "expected_routing": "NEEDS_REVIEW"
+  },
+  {
+    "slug": "broken-site",
+    "merchant_name": "QuickSettles Services",
+    "category": "Financial Services",
+    "business_description": "Settlement optimization for businesses.",
+    "document_path": "demo/docs/broken-site.txt",
+    "website_path": "/broken-site-missing/",
+    "expected_routing": "REJECT"
+  },
+  {
+    "slug": "investment-returns",
+    "merchant_name": "Golden Alpha Ventures",
+    "category": "Financial Services",
+    "business_description": "High-yield investment advisory with guaranteed returns.",
+    "document_path": "demo/docs/investment-returns.txt",
+    "website_path": "/investment-returns/",
+    "expected_routing": "REJECT"
+  },
+  {
+    "slug": "maintenance-edge",
+    "merchant_name": "Cobalt Systems Private Limited",
+    "category": "Software",
+    "business_description": "ERP software for manufacturing firms.",
+    "document_path": "demo/docs/maintenance-edge.txt",
+    "website_path": "/maintenance-edge/",
+    "expected_routing": "APPROVE"
+  }
+]

@@ -1,0 +1,22 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+.pytest_cache/
+
+# Build metadata
+*.egg-info/
+
+# Environment files
+.env
+.env.*
+
+# Runtime data artifacts
+data/merchant_review.db
+data/uploads/
+
+# OS/editor noise
+.DS_Store
+.vscode/

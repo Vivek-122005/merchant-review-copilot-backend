@@ -1,0 +1,7 @@
+Business Name: Acme Foods Private Limited
+PAN: ABCDE1234F
+GST: 29ABCDE1234F1Z5
+Address: 12 Residency Road, Bengaluru, Karnataka 560001
+Email: founders@acmefoods.in
+Phone: +91 9876543210
+Nature of Business: Catering services

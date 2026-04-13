@@ -1,0 +1,7 @@
+Business Name: Cobalt Systems Private Limited
+PAN: AABCC1234D
+GST: 29AABCC1234D1Z9
+Address: Whitefield, Bengaluru, Karnataka 560066
+Email: team@cobaltsystems.io
+Phone: +91 9000012345
+Nature of Business: ERP software
