@@ -3,7 +3,10 @@ from pathlib import Path
 
 
 BASE_DIR = Path(__file__).resolve().parents[2]
-DATA_DIR = BASE_DIR / "data"
+if os.getenv("VERCEL"):
+    DATA_DIR = Path("/tmp/merchant-review-data")
+else:
+    DATA_DIR = BASE_DIR / "data"
 UPLOADS_DIR = DATA_DIR / "uploads"
 SQLITE_DB_PATH = DATA_DIR / "merchant_review.db"
 SQLALCHEMY_DATABASE_URL = f"sqlite:///{SQLITE_DB_PATH}"
